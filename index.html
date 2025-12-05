@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Batismo 2K25</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+    
+    body {
+      color: #222;
+      overflow-x: hidden;
+      line-height: 1.5;
+      background: linear-gradient(315deg, #e0c3fc 0%, #8ec5fc 74%);
+      background-size: 400% 400%;
+      animation: gradientAnimation 15s ease infinite;
+    }
+
+    @keyframes gradientAnimation {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    :root {
+      --accent-color: #3a7bd5;
+      --card-bg: rgba(255, 255, 255, 0.6);
+      --card-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+    }
+
+    /* ANIMAÇÕES GLOBAIS */
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: 0.8s ease-out;
+    }
+    [data-reveal].visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    header {
+      min-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    header h1 {
+      font-size: 3.8rem;
+      font-weight: 800;
+      background: linear-gradient(45deg, var(--accent-color), #6dd5ed);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    header p {
+      margin-top: 12px;
+      font-size: 1.2rem;
+      opacity: 0.7;
+      max-width: 600px;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 22px;
+      padding: 40px;
+      box-shadow: var(--card-shadow);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      transition: 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 40px rgba(31, 38, 135, 0.15);
+    }
+
+    .card-centered {
+      text-align: center;
+    }
+
+    .map-image {
+      max-width: 500px; /* Limita o tamanho máximo em telas grandes */
+      width: 100%; /* Garante que se ajuste em telas menores */
+      border-radius: 18px;
+      display: block;
+      margin: 15px auto 0;
+    }
+
+    h2 {
+      font-size: 2.4rem;
+      margin-bottom: 20px;
+      font-weight: 700;
+      color: var(--accent-color);
+    }
+
+    footer {
+      text-align: center;
+      padding: 50px;
+      background: rgba(255, 255, 255, 0.2);
+      color: #fff;
+      margin-top: 40px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .btn {
+      margin-top: 25px;
+      display: inline-block;
+      padding: 14px 28px;
+      background: linear-gradient(45deg, var(--accent-color), #6dd5ed);
+      color: #fff;
+      border-radius: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.3s, box-shadow 0.3s;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+
+    /* AJUSTES PARA DISPOSITIVOS MÓVEIS */
+    @media (max-width: 768px) {
+      header {
+        padding: 20px 15px;
+      }
+      header h1 {
+        font-size: 2.8rem;
+      }
+      header p {
+        font-size: 1.1rem;
+      }
+      section {
+        padding: 60px 5%;
+      }
+      h2 {
+        font-size: 2rem;
+      }
+    }
+
+    /* LAYOUT GRID PARA DESKTOPS */
+    @media (min-width: 992px) {
+      .grid-container {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+
+  </style>
+</head>
+<body>
+
+  <header data-reveal>
+    <h1>Batismo 2025</h1>
+    <p>Um novo começo, uma nova vida, um novo propósito. Celebre conosco este dia inesquecível.</p>
+    <a href="#sobre" class="btn">Saiba Mais</a>
+  </header>
+
+  <section id="sobre" data-reveal>
+    <div class="card">
+      <h2>O Significado do Batismo</h2>
+      <p>O batismo representa o início de uma nova caminhada. É um marco de transformação, fé e entrega total a Cristo. Um passo público e poderoso que confirma aquilo que Deus já começou dentro de você.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="grid-container">
+      <div class="card" data-reveal>
+        <h2>Quando e Onde?</h2>
+        <p>📅 Data: 07 de Dezembro de 2025<br>📍 Local: Chácara da Promessa — Socorro, SP<br>⏰ Horário: 11h</p>
+      </div>
+      <div class="card" data-reveal>
+        <h2>Prepare-se Para o Grande Dia</h2>
+        <p>Será um momento especial, organizado com carinho! Este é o seu momento de viver algo extraordinário...estamos honrados em caminhar com você.</p>
+      </div>
+    </div>
+  </section>
+
+  <section data-reveal>
+    <div class="card card-centered">
+      <h2>Como Chegar</h2>
+      <img src="mapa.jpeg" alt="Mapa do local" class="map-image">
+      <a href="https://maps.app.goo.gl/S1pcDKDQE1Nh8iUB6?g_st=ipc" target="_blank" class="btn">Saiba como chegar</a>
+    </div>
+  </section>
+
+  <footer>
+    <h2>Batismo 2K25</h2>
+    <p>© 2025 - Feito com propósito para um dia inesquecível.</p>
+  </footer>
+
+  <script>
+    const items = document.querySelectorAll('[data-reveal]');
+
+    const revealOnScroll = () => {
+      const trigger = window.innerHeight * 0.85;
+      items.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if (top < trigger) el.classList.add('visible');
+      });
+    };
+
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+  </script>
+
+</body>
+</html>
